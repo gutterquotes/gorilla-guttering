@@ -66,3 +66,36 @@ footer p{font-size:.9rem;text-align:right}
   .brand img { width: 37px; height: 37px; }
   .brand small { font-size: .67rem; letter-spacing: .19em; }
 }
+
+/* Gorilla Guttering brand */
+:root { --ink: #151613; --yellow: #ffcd00; }
+header { border-top: 4px solid var(--yellow); }
+.brand {
+  align-items: center;
+  gap: .62rem;
+  font-size: 2.35rem;
+  font-weight: 900;
+  letter-spacing: -.035em;
+  line-height: .82;
+}
+.brand img { width: 58px; height: 58px; }
+.brand small {
+  color: var(--ink);
+  background: var(--yellow);
+  width: max-content;
+  padding: .24rem .31rem .26rem .46rem;
+  font-size: .76rem;
+  letter-spacing: .19em;
+  line-height: 1;
+}
+.hero h1 { font-size: clamp(4rem, 10vw, 10rem); letter-spacing: -.042em; }
+.hero h1 em { display: inline-block; }
+.hero .eyebrow { color: var(--paper); border-left: .3rem solid var(--yellow); padding-left: .65rem; }
+.button { border-radius: 0; font-weight: 900; }
+
+@media (max-width: 700px) {
+  .brand { font-size: 1.65rem; gap: .38rem; }
+  .brand img { width: 42px; height: 42px; }
+  .brand small { font-size: .57rem; padding: .18rem .22rem .2rem .3rem; }
+  .hero h1 { font-size: clamp(3.4rem, 13.5vw, 6.5rem); }
+}
