@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="#f8ce36" d="M12 3h48L50 61H2z"/><path fill="#1a1b18" d="M22 13h21l8 11-3 16-8 12H23l-9-11-2-16zm-2 14 4 7 7-4 8 4 5-7-13 2zm3 12 4 7h11l4-7-10-4z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Gorilla Guttering</title>
+  <path fill="#f8ce36" d="M32 2 47 7 54 16 56 24 62 27 61 39 55 44 51 53 42 61H22L13 53 9 44 3 39 2 27 8 24 10 16 17 7Z"/>
+  <path fill="#1a1b18" d="m32 10 12 4 6 8 2 10-4 10-5 9-11 4-11-4-5-9-4-10 2-10 6-8Z"/>
+  <path fill="#f8ce36" d="m16 24 8-3 8 4 8-4 8 3-3 7-9 1-4-3-4 3-9-1Zm8 11 8-3 8 3 6 7-5 8-9 3-9-3-5-8Z"/>
+  <path fill="#1a1b18" d="m26 37 6 2 6-2-2 5-4 2-4-2Zm-2 9h16l-3 3H27Z"/>
+</svg>
