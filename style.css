@@ -1,0 +1,58 @@
+:root{--ink:#1a1b18;--yellow:#f8ce36;--paper:#f5f3ec;--muted:#53534c;color:var(--ink);background:var(--paper);font:16px/1.6 "DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0}
+a{color:inherit}
+.wrap{width:min(100% - 3rem,74rem);margin-inline:auto}
+header,footer{background:var(--ink);color:var(--paper)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:78px}
+.brand{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;font:900 1.85rem/.85 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.04em}
+.brand small{display:block;font-size:.72rem;letter-spacing:.29em;margin-top:.42rem}
+nav{display:flex;gap:2rem}
+nav a{text-decoration:none;font-weight:700}
+nav a:hover{color:var(--yellow)}
+.button{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.75rem 1.25rem;background:var(--yellow);color:var(--ink);text-decoration:none;font:800 1.12rem/1.05 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.05em;border:2px solid transparent;cursor:pointer}
+.button:hover{background:white;border-color:var(--ink)}
+:focus-visible{outline:3px solid #a06000;outline-offset:4px}
+.hero{position:relative;isolation:isolate;background:#262723;color:var(--paper);overflow:hidden}
+.hero-photo{position:absolute;inset:0 0 0 35%;z-index:-1;background:linear-gradient(90deg,#262723 0%,#26272355 31%,#0001 60%),url('https://valuefilter.com/assets/valuefilter-gutter-guard-roof-edge-installation.webp') center 57% / cover no-repeat}
+.hero-content{padding-block:clamp(5.5rem,10vw,9rem)}
+.eyebrow{font:800 1rem/1.1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.17em;text-transform:uppercase;margin:0 0 .85rem}
+.hero .eyebrow,.hero em{color:var(--yellow)}
+h1,h2,h3,.spec{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;font-weight:900;line-height:.88;margin:0}
+h1{font-size:clamp(3.75rem,10vw,9.5rem);letter-spacing:-.02em}
+h1 em{font-style:normal}
+.intro{max-width:26rem;font-size:1.15rem;margin:1.55rem 0}
+.spec{background:var(--yellow);font-size:clamp(.85rem,2vw,1.4rem);letter-spacing:.055em}
+.spec .wrap{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.spec span{padding:1.15rem .45rem;line-height:1.1}
+.spec span+span{border-left:1px solid #1a1b1840}
+.section{padding-block:clamp(3.8rem,8vw,7rem)}
+h2{font-size:clamp(3.05rem,6vw,6rem);letter-spacing:-.015em}
+h3{font-size:2rem;line-height:1}
+.lede{max-width:41rem;font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2.2rem}
+article{border-top:5px solid var(--ink);background:#eae6db;padding:1.5rem}
+article p{color:var(--muted);margin-bottom:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,6vw,6rem)}
+.process{background:var(--ink);color:var(--paper)}
+.process .eyebrow{color:var(--yellow)}
+ol{margin:0;padding-left:1.8rem}
+li{padding:.85rem .6rem;border-bottom:1px solid #ffffff42}
+li::marker{color:var(--yellow);font-weight:800}
+li strong{display:block}
+details{border-top:1px solid #b8b5a9;padding:.9rem 0}
+details:last-child{border-bottom:1px solid #b8b5a9}
+summary{cursor:pointer;font-weight:800}
+details p{margin-bottom:0;color:var(--muted)}
+.project{background:var(--yellow)}
+.project form{background:var(--paper);padding:clamp(1rem,3vw,2rem);box-shadow:7px 7px 0 var(--ink)}
+label{display:block;font-weight:700;margin-bottom:.25rem}
+label span{font-weight:400}
+input,select,textarea{display:block;width:100%;font:inherit;margin-bottom:1rem;padding:.65rem;color:inherit;background:white;border:1px solid #76766e;border-radius:0}
+select{appearance:none;padding-right:2rem;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%231a1b18' stroke-width='2'/%3E%3C/svg%3E") right .75rem center no-repeat}
+.status:empty{display:none}
+footer{padding:.65rem 0}
+footer p{font-size:.9rem;text-align:right}
+@media(max-width:700px){.wrap{width:calc(100% - 2rem)}header nav{display:none}.hero-photo{inset:0;background-image:linear-gradient(90deg,#22241fe8,#22241f85),url('https://valuefilter.com/assets/valuefilter-gutter-guard-roof-edge-installation.webp');background-position:62% center}.grid,.split{grid-template-columns:1fr}.nav{gap:.6rem}.brand img{width:38px;height:38px}.brand{font-size:1.55rem}.brand small{font-size:.61rem}.nav .button{font-size:1rem;padding-inline:.7rem}}
+
+.photo-credit{position:absolute;right:1rem;bottom:.65rem;color:white;background:#1a1b18;padding:.2rem .5rem;font-size:.82rem}
